@@ -19,7 +19,7 @@
 ##############################################################################
 {
     "name": "Accounting Reports Customized for Argentina",
-    "version": "19.0.1.30.0",
+    "version": "19.0.1.31.0",
     "category": "Accounting",
     "sequence": 14,
     "summary": "",
@@ -57,6 +57,7 @@
         "data/misiones_report.xml",
         "data/santa_fe_report.xml",
         "data/tucuman_report.xml",
+        "data/salta_report.xml",
         "data/sicore_report.xml",
         "data/sire_report.xml",
         "data/inflation_adjustment_index.xml",
